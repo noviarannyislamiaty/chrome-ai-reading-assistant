@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "How a Fictional Island Stores Summer Sun in Salt",
+    "url": "demo/oskarra-salt-battery.html",
+    "headings": [
+      "How a Fictional Island Stores Summer Sun in Salt"
+    ]
+  },
+  "stats": {
+    "sentences": 17,
+    "words": 332,
+    "syllables": 536,
+    "complexWords": 48,
+    "characters": 1665,
+    "readingTimeMin": 1,
+    "fleschReadingEase": 50.4,
+    "fleschKincaidGrade": 11.1,
+    "level": "Fairly difficult"
+  },
+  "summary": [
+    "On the fictional Isle of Oskarra, the Tidewell Energy Cooperative has spent four winters testing a simple idea: heat collected in July can warm homes in January if it is stored in salt.",
+    "Engineers also had to manage a thermocline, the boundary layer between hot and cooler salt in the same tank.",
+    "Some residents worry about the cost of replacing corroded heat exchangers, because the salt is hygroscopic, meaning it absorbs moisture from the air and becomes more corrosive when it does."
+  ],
+  "keyPoints": [
+    {
+      "phrase": "salt",
+      "sentence": "On the fictional Isle of Oskarra, the Tidewell Energy Cooperative has spent four winters testing a simple idea: heat collected in July can warm homes in January if it is stored in salt."
+    },
+    {
+      "phrase": "heat",
+      "sentence": "Some residents worry about the cost of replacing corroded heat exchangers, because the salt is hygroscopic, meaning it absorbs moisture from the air and becomes more corrosive when it does."
+    },
+    {
+      "phrase": "winters",
+      "sentence": "The tanks returned about 61 percent of the heat put into them, and the cooperative reports that diesel deliveries for heating fell by roughly a third compared with the winter before the trial."
+    },
+    {
+      "phrase": "tanks",
+      "sentence": "Engineers also had to manage a thermocline, the boundary layer between hot and cooler salt in the same tank."
+    },
+    {
+      "phrase": "cooperative",
+      "sentence": "The cooperative plans to publish its maintenance costs next spring so that other small islands can judge whether salt storage is worth copying."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "intermittency",
+      "occurrences": 2,
+      "definition": "solar output rises and falls with the weather and the seasons, so supply rarely matches the moment people actually need heat",
+      "source": "article-definition",
+      "context": "Intermittency means that solar output rises and falls with the weather and the seasons, so supply rarely matches the moment people actually need heat."
+    },
+    {
+      "term": "photovoltaic",
+      "occurrences": 1,
+      "definition": "devices that turn sunlight directly into electricity",
+      "source": "article-definition",
+      "context": "Their rooftop photovoltaic panels, which are devices that turn sunlight directly into electricity, generate a surplus from May to September and a deficit for the rest of the year."
+    },
+    {
+      "term": "hygroscopic",
+      "occurrences": 1,
+      "definition": "it absorbs moisture from the air and becomes more corrosive when it does",
+      "source": "article-definition",
+      "context": "Some residents worry about the cost of replacing corroded heat exchangers, because the salt is hygroscopic, meaning it absorbs moisture from the air and becomes more corrosive when it does."
+    },
+    {
+      "term": "thermocline",
+      "occurrences": 2,
+      "definition": "boundary layer between hot and cooler salt in the same tank",
+      "source": "article-definition",
+      "context": "Engineers also had to manage a thermocline, the boundary layer between hot and cooler salt in the same tank."
+    },
+    {
+      "term": "eutectic",
+      "occurrences": 1,
+      "definition": "blend whose components melt together at a single temperature lower than either would on its own",
+      "source": "article-definition",
+      "context": "The salt was chosen because it is a eutectic mixture, a blend whose components melt together at a single temperature lower than either would on its own."
+    },
+    {
+      "term": "deliveries",
+      "occurrences": 1,
+      "definition": null,
+      "source": "context-only",
+      "context": "The tanks returned about 61 percent of the heat put into them, and the cooperative reports that diesel deliveries for heating fell by roughly a third compared with the winter before the trial."
+    },
+    {
+      "term": "desirable",
+      "occurrences": 1,
+      "definition": null,
+      "source": "context-only",
+      "context": "A sharp thermocline is desirable because it means hot salt stays on top and can be drawn off at a steady temperature."
+    },
+    {
+      "term": "maintenance",
+      "occurrences": 1,
+      "definition": null,
+      "source": "context-only",
+      "context": "The cooperative plans to publish its maintenance costs next spring so that other small islands can judge whether salt storage is worth copying."
+    }
+  ],
+  "provider": "offline-textrank",
+  "warnings": [],
+  "timingMs": null,
+  "sampleExplain": {
+    "selection": "photovoltaic",
+    "kind": "term",
+    "definition": "devices that turn sunlight directly into electricity",
+    "inSentence": "Their rooftop photovoltaic panels, which are devices that turn sunlight directly into electricity, generate a surplus from May to September and a deficit for the rest of the year.",
+    "related": [],
+    "hardWords": [
+      "photovoltaic"
+    ],
+    "readability": null,
+    "note": "Definition taken from the article itself.",
+    "explanation": null,
+    "provider": "offline-textrank"
+  }
+}

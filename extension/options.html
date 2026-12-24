@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Reading Assistant – Options</title>
+  <link rel="stylesheet" href="popup.css" />
+  <style>body{width:auto;max-width:560px;padding:20px} label{display:block;margin:12px 0 4px;font-weight:600} input,select{width:100%;padding:5px;font:inherit}</style>
+</head>
+<body>
+  <h1>Reading Assistant – Options</h1>
+  <label for="provider">Summary engine</label>
+  <select id="provider">
+    <option value="offline">Offline (TextRank, nothing leaves your browser)</option>
+    <option value="anthropic">LLM (Anthropic API, your own key)</option>
+  </select>
+  <label for="apiKey">Anthropic API key</label>
+  <input id="apiKey" type="password" autocomplete="off" placeholder="Stored only in this browser (chrome.storage.local)" />
+  <label for="model">Model id</label>
+  <input id="model" type="text" />
+  <label for="summarySentences">Summary length (sentences)</label>
+  <input id="summarySentences" type="number" min="1" max="8" />
+  <p class="muted">With the LLM engine, the article text you choose to analyse is sent to the Anthropic API. The key is never synced or bundled.</p>
+  <div class="actions">
+    <button id="save" class="primary">Save</button>
+    <button id="clearKey">Remove key</button>
+  </div>
+  <p id="status" class="muted" role="status"></p>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

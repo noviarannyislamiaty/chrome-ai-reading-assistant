@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Teaching Fractions by Folding Paper in the Fictional Dunmere District",
+    "url": "demo/dunmere-paper-fractions.html",
+    "headings": [
+      "Teaching Fractions by Folding Paper in the Fictional Dunmere District"
+    ]
+  },
+  "stats": {
+    "sentences": 13,
+    "words": 290,
+    "syllables": 452,
+    "complexWords": 31,
+    "characters": 1471,
+    "readingTimeMin": 1,
+    "fleschReadingEase": 52.3,
+    "fleschKincaidGrade": 11.5,
+    "level": "Fairly difficult"
+  },
+  "summary": [
+    "Teachers in the fictional Dunmere school district spent a year replacing worksheet drills on fractions with lessons built around folding strips of paper.",
+    "The idea came from a group of fourth-grade teachers who noticed that many pupils could recite rules such as finding a common denominator without understanding what a fraction actually is.",
+    "Folding a strip in half and then in half again makes quarters visible, and laying a strip folded in thirds next to one folded in sixths shows equivalence, the idea that two fractions with different numbers can name the same amount."
+  ],
+  "keyPoints": [
+    {
+      "phrase": "teachers",
+      "sentence": "Teachers in the fictional Dunmere school district spent a year replacing worksheet drills on fractions with lessons built around folding strips of paper."
+    },
+    {
+      "phrase": "fractions",
+      "sentence": "The idea came from a group of fourth-grade teachers who noticed that many pupils could recite rules such as finding a common denominator without understanding what a fraction actually is."
+    },
+    {
+      "phrase": "folding",
+      "sentence": "Folding a strip in half and then in half again makes quarters visible, and laying a strip folded in thirds next to one folded in sixths shows equivalence, the idea that two fractions with different numbers can name the same amount."
+    },
+    {
+      "phrase": "strips",
+      "sentence": "Pupils kept their strips in envelopes and used them for comparison tasks, such as deciding whether five eighths is larger than two thirds, before they learned to compare fractions with arithmetic."
+    },
+    {
+      "phrase": "larger",
+      "sentence": "Teachers also noticed fewer misconceptions, such as the common belief that one eighth must be larger than one sixth because eight is larger than six."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "equivalence",
+      "occurrences": 1,
+      "definition": "idea that two fractions with different numbers can name the same amount",
+      "source": "article-definition",
+      "context": "Folding a strip in half and then in half again makes quarters visible, and laying a strip folded in thirds next to one folded in sixths shows equivalence, the idea that two fractions with different numbers can name the same amount."
+    },
+    {
+      "term": "denominator",
+      "occurrences": 1,
+      "definition": null,
+      "source": "context-only",
+      "context": "The idea came from a group of fourth-grade teachers who noticed that many pupils could recite rules such as finding a common denominator without understanding what a fraction actually is."
+    },
+    {
+      "term": "misconceptions",
+      "occurrences": 1,
+      "definition": null,
+      "source": "context-only",
+      "context": "Teachers also noticed fewer misconceptions, such as the common belief that one eighth must be larger than one sixth because eight is larger than six."
+    },
+    {
+      "term": "procedural",
+      "occurrences": 2,
+      "definition": null,
+      "source": "context-only",
+      "context": "The teachers describe the approach as building a conceptual model before a procedural one."
+    },
+    {
+      "term": "arithmetic",
+      "occurrences": 1,
+      "definition": null,
+      "source": "context-only",
+      "context": "Pupils kept their strips in envelopes and used them for comparison tasks, such as deciding whether five eighths is larger than two thirds, before they learned to compare fractions with arithmetic."
+    },
+    {
+      "term": "identical",
+      "occurrences": 1,
+      "definition": null,
+      "source": "context-only",
+      "context": "In the folding lessons, each pupil receives identical paper strips."
+    },
+    {
+      "term": "conceptual",
+      "occurrences": 2,
+      "definition": null,
+      "source": "context-only",
+      "context": "The teachers describe the approach as building a conceptual model before a procedural one."
+    },
+    {
+      "term": "ability",
+      "occurrences": 1,
+      "definition": null,
+      "source": "context-only",
+      "context": "A conceptual model is a mental picture of why a rule works, while procedural fluency is the ability to carry out the rule quickly and accurately."
+    }
+  ],
+  "provider": "offline-textrank",
+  "warnings": [],
+  "timingMs": null,
+  "sampleExplain": {
+    "selection": "equivalence",
+    "kind": "term",
+    "definition": "idea that two fractions with different numbers can name the same amount",
+    "inSentence": "Folding a strip in half and then in half again makes quarters visible, and laying a strip folded in thirds next to one folded in sixths shows equivalence, the idea that two fractions with different numbers can name the same amount.",
+    "related": [],
+    "hardWords": [
+      "equivalence"
+    ],
+    "readability": null,
+    "note": "Definition taken from the article itself.",
+    "explanation": null,
+    "provider": "offline-textrank"
+  }
+}

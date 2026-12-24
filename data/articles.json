@@ -1,0 +1,72 @@
+{
+  "_note": "All articles, places, people and organisations below are fictional and were written for this demo. Reference summaries were written by hand before the summarizer was run. 'defined_terms' lists, by hand, the terms each article explicitly defines; used to measure glossary/explain recall.",
+  "articles": [
+    {
+      "id": "oskarra-salt-battery",
+      "title": "How a Fictional Island Stores Summer Sun in Salt",
+      "byline": "Demo article · fictional",
+      "paragraphs": [
+        "On the fictional Isle of Oskarra, the Tidewell Energy Cooperative has spent four winters testing a simple idea: heat collected in July can warm homes in January if it is stored in salt.",
+        "The cooperative's 240 households already produce more electricity than they need on sunny afternoons. Their rooftop photovoltaic panels, which are devices that turn sunlight directly into electricity, generate a surplus from May to September and a deficit for the rest of the year.",
+        "Intermittency is the core problem. Intermittency means that solar output rises and falls with the weather and the seasons, so supply rarely matches the moment people actually need heat.",
+        "Tidewell's answer is a row of insulated steel tanks filled with a molten salt mixture. During summer, surplus electricity drives resistive heaters that raise the salt to about 290 degrees Celsius. In winter, a heat exchanger draws that warmth into the island's district heating loop.",
+        "The salt was chosen because it is a eutectic mixture, a blend whose components melt together at a single temperature lower than either would on its own. That property lets the tanks hold large amounts of heat without the salt freezing solid inside the pipes.",
+        "Engineers also had to manage a thermocline, the boundary layer between hot and cooler salt in the same tank. A sharp thermocline is desirable because it means hot salt stays on top and can be drawn off at a steady temperature.",
+        "After four winters the results are modest but encouraging. The tanks returned about 61 percent of the heat put into them, and the cooperative reports that diesel deliveries for heating fell by roughly a third compared with the winter before the trial.",
+        "Not everyone is convinced. Some residents worry about the cost of replacing corroded heat exchangers, because the salt is hygroscopic, meaning it absorbs moisture from the air and becomes more corrosive when it does.",
+        "The cooperative plans to publish its maintenance costs next spring so that other small islands can judge whether salt storage is worth copying."
+      ],
+      "reference_summary": "A fictional island energy cooperative stores surplus summer solar electricity as heat in tanks of molten salt and uses it to warm homes in winter. The eutectic salt mixture and a well-managed thermocline let the tanks return about 61 percent of the stored heat, and diesel use for heating fell by about a third. Corrosion from the hygroscopic salt and maintenance costs remain open questions that the cooperative will report on next spring.",
+      "defined_terms": [
+        "photovoltaic",
+        "intermittency",
+        "eutectic",
+        "thermocline",
+        "hygroscopic"
+      ]
+    },
+    {
+      "id": "velloran-pollinator-roofs",
+      "title": "Velloran's Rooftop Pollinator Corridors: A Fictional City Experiment",
+      "byline": "Demo article · fictional",
+      "paragraphs": [
+        "The fictional city of Velloran has turned 86 flat roofs into small meadows in an attempt to reconnect parks that were cut apart by roads and housing.",
+        "Urban ecologists describe the problem as habitat fragmentation, the breaking of a continuous habitat into isolated patches that many insects cannot cross. Bees and hoverflies that forage within a few hundred metres of their nests simply never reach flowers on the other side of a wide avenue.",
+        "The city's plan places green roofs no more than 300 metres apart so that they form stepping stones between the riverside park and the old cemetery gardens on the hill.",
+        "Each roof is planted with a substrate, a shallow layer of crushed brick, compost and sand that holds water but stays light enough for older buildings to carry. Planting lists favour native wildflowers that bloom in sequence from April to October.",
+        "Volunteers from three secondary schools count pollinators on the roofs every fortnight. In the second summer they recorded 41 bee species, up from 23 in the baseline survey taken before planting.",
+        "The biggest gains came on roofs that sit closest to existing parks. Roofs in the middle of the densest blocks attracted fewer species, which suggests that the corridor works best when it grows outward from established habitat.",
+        "Building owners say the meadows have side benefits. Stormwater runoff from planted roofs fell noticeably during heavy rain, and top-floor flats stayed cooler during the August heatwave.",
+        "The experiment has limits. Two years is a short time for an ecological study, and the volunteer counts were not designed as a controlled trial, so the city cautions against reading the species numbers as proof of cause and effect.",
+        "Velloran intends to add another 40 roofs and to pay an independent team to repeat the survey with a proper control group."
+      ],
+      "reference_summary": "The fictional city of Velloran planted wildflower meadows on 86 flat roofs placed no more than 300 metres apart to act as stepping stones between fragmented parks. School volunteers counted 41 bee species after two summers, up from 23, with the largest gains on roofs near existing parks. The city warns the counts are not a controlled trial and plans 40 more roofs and an independent survey with a control group.",
+      "defined_terms": [
+        "habitat fragmentation",
+        "substrate"
+      ]
+    },
+    {
+      "id": "dunmere-paper-fractions",
+      "title": "Teaching Fractions by Folding Paper in the Fictional Dunmere District",
+      "byline": "Demo article · fictional",
+      "paragraphs": [
+        "Teachers in the fictional Dunmere school district spent a year replacing worksheet drills on fractions with lessons built around folding strips of paper.",
+        "The idea came from a group of fourth-grade teachers who noticed that many pupils could recite rules such as finding a common denominator without understanding what a fraction actually is.",
+        "In the folding lessons, each pupil receives identical paper strips. Folding a strip in half and then in half again makes quarters visible, and laying a strip folded in thirds next to one folded in sixths shows equivalence, the idea that two fractions with different numbers can name the same amount.",
+        "The teachers describe the approach as building a conceptual model before a procedural one. A conceptual model is a mental picture of why a rule works, while procedural fluency is the ability to carry out the rule quickly and accurately.",
+        "Pupils kept their strips in envelopes and used them for comparison tasks, such as deciding whether five eighths is larger than two thirds, before they learned to compare fractions with arithmetic.",
+        "At the end of the year, the district compared a short fractions test across classes. Classes that used folding scored an average of 72 percent, while classes that kept the old worksheets averaged 64 percent on the same test.",
+        "Teachers also noticed fewer misconceptions, such as the common belief that one eighth must be larger than one sixth because eight is larger than six.",
+        "The district is careful about the numbers. Classes were not randomly assigned, the teachers who volunteered for folding may have been unusually motivated, and the test was written locally rather than validated.",
+        "Next year Dunmere plans a randomised comparison across twelve schools and will share its lesson plans with any teacher who asks."
+      ],
+      "reference_summary": "Teachers in the fictional Dunmere district replaced fraction worksheets with lessons in which pupils fold paper strips to see halves, quarters and equivalent fractions before learning the rules. Classes using folding averaged 72 percent on a local fractions test against 64 percent for worksheet classes, and showed fewer misconceptions. Because classes were not randomly assigned and the test was not validated, the district plans a randomised comparison across twelve schools next year.",
+      "defined_terms": [
+        "equivalence",
+        "conceptual model",
+        "procedural fluency"
+      ]
+    }
+  ]
+}

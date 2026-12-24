@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "AI Reading Assistant",
+  "short_name": "Reading Assistant",
+  "version": "1.0.0",
+  "description": "Summarise the article you are reading: key points, glossary, reading time, readability, explain highlights, Markdown notes.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "action": {
+    "default_title": "Summarise this article",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_page": "options.html",
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+R" },
+      "description": "Open the reading assistant"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "minimum_chrome_version": "102"
+}

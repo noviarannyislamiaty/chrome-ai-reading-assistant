@@ -1,0 +1,59 @@
+{
+  "generated_by": "node scripts/evaluate.mjs",
+  "environment": {
+    "node": "v22.23.5",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "timed_runs_per_article": 50
+  },
+  "articles": [
+    {
+      "id": "oskarra-salt-battery",
+      "words": 332,
+      "fleschReadingEase": 50.4,
+      "fleschKincaidGrade": 11.1,
+      "readingTimeMin": 1,
+      "rouge1_f1_textrank": 0.397,
+      "rouge1_f1_lead3": 0.397,
+      "rouge1_recall_textrank": 0.419,
+      "rouge1_recall_lead3": 0.405,
+      "glossary_recall_defined_terms": "5/5",
+      "explain_definition_found": "5/5",
+      "median_ms_per_article": 12.889
+    },
+    {
+      "id": "velloran-pollinator-roofs",
+      "words": 297,
+      "fleschReadingEase": 55.7,
+      "fleschKincaidGrade": 10.4,
+      "readingTimeMin": 1,
+      "rouge1_f1_textrank": 0.322,
+      "rouge1_f1_lead3": 0.317,
+      "rouge1_recall_textrank": 0.324,
+      "rouge1_recall_lead3": 0.324,
+      "glossary_recall_defined_terms": "1/2",
+      "explain_definition_found": "2/2",
+      "median_ms_per_article": 11.369
+    },
+    {
+      "id": "dunmere-paper-fractions",
+      "words": 290,
+      "fleschReadingEase": 52.3,
+      "fleschKincaidGrade": 11.5,
+      "readingTimeMin": 1,
+      "rouge1_f1_textrank": 0.359,
+      "rouge1_f1_lead3": 0.338,
+      "rouge1_recall_textrank": 0.417,
+      "rouge1_recall_lead3": 0.319,
+      "glossary_recall_defined_terms": "3/3",
+      "explain_definition_found": "2/3",
+      "median_ms_per_article": 4.94
+    }
+  ],
+  "mean": {
+    "rouge1_f1_textrank": 0.359,
+    "rouge1_f1_lead3": 0.351,
+    "median_ms_per_article": 9.733,
+    "glossary_recall_defined_terms": "9/10",
+    "explain_definition_found": "9/10"
+  }
+}

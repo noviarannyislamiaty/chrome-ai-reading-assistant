@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AI Reading Assistant</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="20" height="20" />
+    <h1>Reading Assistant</h1>
+    <span id="engine" class="badge">offline</span>
+  </header>
+
+  <section id="start">
+    <p class="muted">Works on the page you are reading, only when you click.</p>
+    <button id="analyze" class="primary">Analyze this page</button>
+  </section>
+
+  <p id="status" class="muted" role="status"></p>
+
+  <section id="result" hidden>
+    <h2 id="title"></h2>
+    <div class="stats" id="stats"></div>
+    <nav class="tabs" role="tablist">
+      <button data-tab="summary" class="active">Summary</button>
+      <button data-tab="points">Key points</button>
+      <button data-tab="glossary">Glossary</button>
+      <button data-tab="notes">Notes</button>
+    </nav>
+    <div id="tab-summary" class="tab"></div>
+    <div id="tab-points" class="tab" hidden></div>
+    <div id="tab-glossary" class="tab" hidden></div>
+    <div id="tab-notes" class="tab" hidden>
+      <textarea id="notes" rows="5" placeholder="Your own notes (included in the export)"></textarea>
+    </div>
+    <div class="explain">
+      <button id="explain">Explain highlighted text</button>
+      <div id="explanation"></div>
+    </div>
+    <div class="actions">
+      <button id="export" class="primary">Export .md</button>
+      <button id="copy">Copy Markdown</button>
+    </div>
+    <ul id="warnings" class="warnings"></ul>
+  </section>
+
+  <footer><a href="#" id="options">Options</a></footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
